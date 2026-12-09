@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shuri-mcp-security"
+version = "1.0.0"
+description = "Autonomous MCP Server, .cursorrules & AI Coding Rules Security Scanner and GitHub Action"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Mr. Girish Ramesh Kukreja", email = "kukrejaagirish@gmail.com" }
+]
+keywords = ["mcp", "security", "cursorrules", "ai-security", "prompt-injection", "github-action", "devsecops"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Topic :: Security",
+  "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+shuri = "shuri.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["shuri*"]
