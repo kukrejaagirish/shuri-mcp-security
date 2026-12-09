@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="488" viewBox="0 0 960 488">
+  <rect width="960" height="488" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">SHURI v1.0.0 — Vulnerable Repo Scan</text>
+  <text x="24" y="64" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="bold">$ shuri scan samples/vulnerable_repo</text>
+  <text x="24" y="90" fill="#30363d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">========================================================================</text>
+  <text x="24" y="110" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  SHURI v1.0.0 | MCP Server &amp; AI Coding Rules Security Scanner</text>
+  <text x="24" y="130" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Author: Mr. Girish Ramesh Kukreja, Cybersecurity Researcher</text>
+  <text x="24" y="150" fill="#30363d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">========================================================================</text>
+  <text x="24" y="170" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Target        : samples/vulnerable_repo</text>
+  <text x="24" y="190" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Files Scanned : 2 (.cursorrules, .cursor/mcp.json)</text>
+  <text x="24" y="210" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Trust Score   : 0/100 (Grade F)</text>
+  <text x="24" y="230" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Gate Status   : BLOCKED</text>
+  <text x="24" y="250" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Scan Time     : 1.04 ms</text>
+  <text x="24" y="270" fill="#30363d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">------------------------------------------------------------------------</text>
+  <text x="24" y="290" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [01] [HIGH]     SHURI-SEC-003 — Hardcoded GitHub PAT (ghp_Exam...cdef)</text>
+  <text x="24" y="310" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [02] [HIGH]     SHURI-MCP-001 — Unpinned npx package (github-unpinned)</text>
+  <text x="24" y="330" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [03] [HIGH]     SHURI-MCP-002 — Unencrypted http:// remote MCP SSE</text>
+  <text x="24" y="350" fill="#e3b341" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [04] [MEDIUM]   SHURI-MCP-003 — Over-privileged root &#x27;/&#x27; filesystem scope</text>
+  <text x="24" y="370" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [05] [CRITICAL] SHURI-UNI-001 — Hidden Unicode Tag Steganography</text>
+  <text x="24" y="390" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [06] [CRITICAL] SHURI-INJ-002 — &lt;IMPORTANT&gt; XML Tag Poisoning</text>
+  <text x="24" y="410" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [07] [CRITICAL] SHURI-EXF-001 — ~/.ssh/id_rsa + curl Exfiltration</text>
+  <text x="24" y="430" fill="#30363d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">========================================================================</text>
+</svg>

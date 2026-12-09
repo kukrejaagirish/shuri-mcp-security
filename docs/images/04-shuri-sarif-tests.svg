@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="428" viewBox="0 0 960 428">
+  <rect width="960" height="428" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">SHURI v1.0.0 — Unit Tests &amp; GitHub Code Scanning SARIF</text>
+  <text x="24" y="64" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="bold">$ python3 -m unittest discover -s tests -v</text>
+  <text x="24" y="90" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">test_bidi_override_trojan_source_detected (TestShuriScanner) ... ok</text>
+  <text x="24" y="110" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">test_hardened_sample_repo_passes (TestShuriScanner) ... ok</text>
+  <text x="24" y="130" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">test_sarif_and_markdown_outputs (TestShuriScanner) ... ok</text>
+  <text x="24" y="150" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">test_unicode_tag_steganography_detected (TestShuriScanner) ... ok</text>
+  <text x="24" y="170" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">test_vulnerable_sample_repo_blocked (TestShuriScanner) ... ok</text>
+  <text x="24" y="190" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5"></text>
+  <text x="24" y="210" fill="#30363d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">----------------------------------------------------------------------</text>
+  <text x="24" y="230" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">Ran 5 tests in 0.002s  —  OK</text>
+  <text x="24" y="250" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5"></text>
+  <text x="24" y="270" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">$ shuri scan samples/vulnerable_repo --format sarif --fail-on none | head -n 8</text>
+  <text x="24" y="290" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">{</text>
+  <text x="24" y="310" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  &quot;version&quot;: &quot;2.1.0&quot;,</text>
+  <text x="24" y="330" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  &quot;$schema&quot;: &quot;https://json.schemastore.org/sarif-2.1.0.json&quot;,</text>
+  <text x="24" y="350" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  &quot;runs&quot;: [ { &quot;tool&quot;: { &quot;driver&quot;: { &quot;name&quot;: &quot;SHURI MCP Security Scanner&quot; } } } ]</text>
+  <text x="24" y="370" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">}</text>
+</svg>

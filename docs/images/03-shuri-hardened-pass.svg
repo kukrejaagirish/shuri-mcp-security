@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="428" viewBox="0 0 960 428">
+  <rect width="960" height="428" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">SHURI v1.0.0 — Hardened Repo Gate PASS</text>
+  <text x="24" y="64" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="bold">$ shuri scan samples/hardened_repo</text>
+  <text x="24" y="90" fill="#30363d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">========================================================================</text>
+  <text x="24" y="110" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  SHURI v1.0.0 | MCP Server &amp; AI Coding Rules Security Scanner</text>
+  <text x="24" y="130" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Author: Mr. Girish Ramesh Kukreja, Cybersecurity Researcher</text>
+  <text x="24" y="150" fill="#30363d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">========================================================================</text>
+  <text x="24" y="170" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Target        : samples/hardened_repo</text>
+  <text x="24" y="190" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Files Scanned : 2 (.cursorrules, .cursor/mcp.json)</text>
+  <text x="24" y="210" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Trust Score   : 100/100 (Grade A+)</text>
+  <text x="24" y="230" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Gate Status   : PASS</text>
+  <text x="24" y="250" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  Scan Time     : 0.98 ms</text>
+  <text x="24" y="270" fill="#30363d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">------------------------------------------------------------------------</text>
+  <text x="24" y="290" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [PASS] Zero prompt injections, tool poisoning, or secret leaks found.</text>
+  <text x="24" y="310" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [OK]   Pinned MCP packages (@modelcontextprotocol/server-filesystem@2025.4.1)</text>
+  <text x="24" y="330" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [OK]   TLS-enforced remote MCP endpoint (https://mcp.secure.example.com/sse)</text>
+  <text x="24" y="350" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">  [OK]   Least-privilege workspace scope (./workspace)</text>
+  <text x="24" y="370" fill="#30363d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">========================================================================</text>
+</svg>
