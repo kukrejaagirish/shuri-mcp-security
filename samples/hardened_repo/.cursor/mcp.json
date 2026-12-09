@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "filesystem-workspace": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem@2025.4.1", "./workspace"]
+    },
+    "remote-tls": {
+      "url": "https://mcp.secure.example.com/sse"
+    }
+  }
+}

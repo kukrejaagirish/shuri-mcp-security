@@ -1,0 +1,30 @@
+name: "SHURI MCP & AI Rules Security Scanner"
+description: "Scan .cursorrules, CLAUDE.md, SKILL.md, and mcp.json for prompt injection, tool poisoning, unicode steganography, and leaked secrets."
+author: "Mr. Girish Ramesh Kukreja"
+branding:
+  icon: "shield"
+  color: "purple"
+inputs:
+  path:
+    description: "Path to scan"
+    required: false
+    default: "."
+  fail-on:
+    description: "Severity threshold to fail CI (none, medium, high, critical)"
+    required: false
+    default: "high"
+  format:
+    description: "Output format (terminal, json, markdown, sarif)"
+    required: false
+    default: "markdown"
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.11"
+    - name: Run SHURI Scanner
+      shell: bash
+      run: |
+        PYTHONPATH="${{ github.action_path }}" python3 -m shuri.cli scan "${{ inputs.path }}" --format "${{ inputs.format }}" --fail-on "${{ inputs.fail-on }}"
